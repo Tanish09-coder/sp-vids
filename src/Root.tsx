@@ -15,6 +15,30 @@ import { palettes, brands, typography } from "./lib/brand";
 import { KeepsakeGraphics } from "./channel/keepsake";
 import { ShipxGraphics } from "./channel/shipx";
 import { DocClipsRoot } from "./docs-clips";
+import { SurePlusPromo } from "./templates/sureplus/SurePlusPromo";
+import { SurePlusNeverLoseTouch } from "./templates/sureplus/nlt/SurePlusNeverLoseTouch";
+import { Scene1NLTProblem } from "./templates/sureplus/nlt/Scene1NLTProblem";
+import { Scene2NLTSolution } from "./templates/sureplus/nlt/Scene2NLTSolution";
+import { Scene3NLTEmotional } from "./templates/sureplus/nlt/Scene3NLTEmotional";
+import { Scene4NLTBrandReveal } from "./templates/sureplus/nlt/Scene4NLTBrandReveal";
+import nltTimings from "../public/audio/nlt/nlt_timings.json";
+import { Scene1Hook } from "./templates/sureplus/Scene1Hook";
+import { Scene2Problem } from "./templates/sureplus/Scene2Problem";
+import { Scene3Intro } from "./templates/sureplus/Scene3Intro";
+import { Scene4Demo } from "./templates/sureplus/Scene4Demo";
+import { Scene5Benefit } from "./templates/sureplus/Scene5Benefit";
+import { Scene6Ending } from "./templates/sureplus/Scene6Ending";
+import { SpecialityIcon } from "./templates/sureplus/MedicalIcons";
+import {
+  SCENE_FRAMES,
+  SPECIALITIES,
+  SURE_COLORS,
+  SURE_FONTS,
+  VIDEO_DURATION_FRAMES,
+  VIDEO_FPS,
+  VIDEO_HEIGHT,
+  VIDEO_WIDTH,
+} from "./templates/sureplus/theme";
 
 // ─── Lacy Shell ──────────────────────────────────────────────────
 const lacy = brands.lacy;
@@ -108,6 +132,189 @@ const junoCaptions: CaptionCue[] = [
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      {/* ─── Sure+ Never Lose Touch With Your Patients (80s, 9:16) ──── */}
+
+      <Composition
+        id="SurePlus-NeverLoseTouch"
+        component={SurePlusNeverLoseTouch}
+        durationInFrames={nltTimings.totalFrames}
+        fps={nltTimings.fps}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+        defaultProps={{ enableAudio: true, showSubtitles: true }}
+      />
+      <Composition
+        id="SurePlus-NLT-Scene1-Problem"
+        component={Scene1NLTProblem}
+        durationInFrames={nltTimings.scenes["1"].durationFrames}
+        fps={nltTimings.fps}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-NLT-Scene2-Solution"
+        component={Scene2NLTSolution}
+        durationInFrames={nltTimings.scenes["2"].durationFrames}
+        fps={nltTimings.fps}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-NLT-Scene3-Emotional"
+        component={Scene3NLTEmotional}
+        durationInFrames={nltTimings.scenes["3"].durationFrames}
+        fps={nltTimings.fps}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-NLT-Scene4-BrandReveal"
+        component={Scene4NLTBrandReveal}
+        durationInFrames={nltTimings.scenes["4"].durationFrames}
+        fps={nltTimings.fps}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      {/* ─── Sure+ Digital Clinical Pad Promo (30s, 9:16) ──── */}
+
+      <Composition
+        id="SurePlusPromo"
+        component={SurePlusPromo}
+        durationInFrames={VIDEO_DURATION_FRAMES}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+        defaultProps={{ enableAudio: true, showSubtitles: true }}
+      />
+
+      {/* Independently editable Sure+ scenes */}
+      <Composition
+        id="SurePlus-Scene1-Hook"
+        component={Scene1Hook}
+        durationInFrames={SCENE_FRAMES.SCENE1.duration}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-Scene2-Problem"
+        component={Scene2Problem}
+        durationInFrames={SCENE_FRAMES.SCENE2.duration}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-Scene3-Intro"
+        component={Scene3Intro}
+        durationInFrames={SCENE_FRAMES.SCENE3.duration}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-Scene4-Demo"
+        component={Scene4Demo}
+        durationInFrames={SCENE_FRAMES.SCENE4.duration}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-Scene5-Benefit"
+        component={Scene5Benefit}
+        durationInFrames={SCENE_FRAMES.SCENE5.duration}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+      <Composition
+        id="SurePlus-Scene6-Ending"
+        component={Scene6Ending}
+        durationInFrames={SCENE_FRAMES.SCENE6.duration}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+      />
+
+      {/* Customized core templates for Sure+ (9:16) */}
+      <Composition
+        id="SurePlus-ProductLaunch-9x16"
+        component={ProductLaunch}
+        durationInFrames={180}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+        defaultProps={{
+          productName: "Sure+",
+          tagline: "Your Speciality.\nYour Workflow.\nYour Digital Pad.",
+          subHeadline: "Customised Digital Clinical Pads for Every Speciality",
+          features: ["Patient History", "Clinical Exam", "Diagnosis", "Treatment Plan", "Prescription"],
+          ctaText: "Discover Sure+",
+          brandColor: SURE_COLORS.navyDeep,
+          accentColor: SURE_COLORS.greenFresh,
+          backgroundColor: SURE_COLORS.navyDeep,
+          logoUrl: "sureplus/sure-plus-logo-white.png",
+          logoOnLightPill: true,
+          logoGlowColor: "rgba(111, 193, 74, 0.55)",
+          websiteUrl: "Clinic Management Software • India",
+          theme: "dark" as const,
+          fontFamily: SURE_FONTS.heading,
+          bodyFontFamily: SURE_FONTS.body,
+          fadeOutOnExit: false,
+        }}
+      />
+
+      <Composition
+        id="SurePlus-FeatureShowcase-9x16"
+        component={FeatureShowcase}
+        durationInFrames={420}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+        defaultProps={{
+          productName: "Sure+ Clinical Pads",
+          features: SPECIALITIES.map((s) => ({
+            title: s.name,
+            description: `${s.shortTag} — Customised digital clinical workflow`,
+            icon: <SpecialityIcon id={s.id} size={76} color={s.accent} />,
+          })),
+          brandColor: SURE_COLORS.blue,
+          accentColor: SURE_COLORS.greenFresh,
+          theme: "light" as const,
+          fontFamily: SURE_FONTS.heading,
+          bodyFontFamily: SURE_FONTS.body,
+        }}
+      />
+
+      <Composition
+        id="SurePlus-AppDemo-9x16"
+        component={AppDemo}
+        durationInFrames={240}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+        defaultProps={{
+          productName: "Sure+ Digital Clinical Pad",
+          tagline: "Patient History to Prescription — Adapted to You",
+          screenshotUrl: "",
+          steps: [
+            { label: "Patient History", icon: "01" },
+            { label: "Clinical Exam", icon: "02" },
+            { label: "Diagnosis & Plan", icon: "03" },
+            { label: "Prescription", icon: "04" },
+          ],
+          brandColor: SURE_COLORS.navy,
+          accentColor: SURE_COLORS.cyan,
+          layout: "vertical" as const,
+          device: "tablet" as const,
+          theme: "light" as const,
+          fontFamily: SURE_FONTS.heading,
+          bodyFontFamily: SURE_FONTS.body,
+        }}
+      />
+
       {/* ─── Lacy Shell Hero (fancy particles + terminal) ──── */}
 
       <Composition

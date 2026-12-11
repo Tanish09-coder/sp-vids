@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sure+ — 2D Cartoon Explainer (30s 9:16 Preview)</title>
+  <style>
+    :root {
+      --navy: #213052;
+      --navy-deep: #0E1A33;
+      --cyan: #13B1E5;
+      --green-fresh: #6FC14A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #0E1A33 0%, #16284C 100%);
+      color: #F8FAFC;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 1080px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .container { grid-template-columns: 1fr; }
+    }
+    .phone-frame {
+      background: #070D1B;
+      border-radius: 36px;
+      padding: 12px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(111, 193, 74, 0.28);
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 26px;
+      display: block;
+      background: #000;
+    }
+    .panel {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 28px;
+      backdrop-filter: blur(12px);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(111, 193, 74, 0.18);
+      border: 1px solid rgba(111, 193, 74, 0.45);
+      color: #9EE37D;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    .specs {
+      color: #B4C4DF;
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+    .chapters {
+      display: grid;
+      gap: 10px;
+    }
+    .chap-btn {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #F8FAFC;
+      border-radius: 14px;
+      padding: 12px 16px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .chap-btn:hover, .chap-btn.active {
+      background: rgba(19, 177, 229, 0.18);
+      border-color: var(--cyan);
+    }
+    .chap-time {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green-fresh);
+      margin-bottom: 2px;
+    }
+    .chap-title { font-weight: 700; font-size: 15px; }
+    .chap-vo { font-size: 12px; color: #CBD5E1; margin-top: 3px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="phone-frame">
+      <video id="promoVideo" controls playsinline preload="metadata">
+        <source src="./sure-plus-promo-1080x1920.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video.
+      </video>
+    </div>
+
+    <div class="panel">
+      <span class="badge">SURE+ • 2D CARTOON STORYTELLING EXPLAINER</span>
+      <h1>Customized Digital Clinical Pad</h1>
+      <p class="specs">1080 × 1920 • 30 FPS • Exactly 30.00s • H.264 MP4 • Hinglish VO + Subtitles</p>
+
+      <div class="chapters" id="chapters">
+        <button class="chap-btn" data-time="0">
+          <div class="chap-time">00:00 – 00:04 • Scene 1 — A Doctor's Everyday Work</div>
+          <div class="chap-title">Cartoon Doctor in Clinic</div>
+          <div class="chap-vo">"Har doctor ka treatment approach alag hota hai."</div>
+        </button>
+        <button class="chap-btn" data-time="4">
+          <div class="chap-time">00:04 – 00:08 • Scene 2 — Different Specialities</div>
+          <div class="chap-title">Cardio, Paeds & Ortho Get the Same Pad</div>
+          <div class="chap-vo">"Lekin sabke liye ek hi generic clinical pad?"</div>
+        </button>
+        <button class="chap-btn" data-time="8">
+          <div class="chap-time">00:08 – 00:14 • Scene 3 — Show the Problem</div>
+          <div class="chap-title">Paperwork Chaos & Frustration</div>
+          <div class="chap-vo">"Unnecessary sections, missing speciality-specific details aur documentation ka extra hassle!"</div>
+        </button>
+        <button class="chap-btn" data-time="14">
+          <div class="chap-time">00:14 – 00:19 • Scene 4 — Introduce Sure+</div>
+          <div class="chap-title">Sure+ Morphs Generic into Customised Pads</div>
+          <div class="chap-vo">"Is problem ka solution hai Sure+!"</div>
+        </button>
+        <button class="chap-btn" data-time="19">
+          <div class="chap-time">00:19 – 00:25 • Scene 5 — Show the Solution</div>
+          <div class="chap-title">3 Speciality-Specific Digital Interfaces</div>
+          <div class="chap-vo">"Ab har speciality ke liye customised digital clinical pad."</div>
+        </button>
+        <button class="chap-btn" data-time="25">
+          <div class="chap-time">00:25 – 00:30 • Scene 6 — Brand Ending</div>
+          <div class="chap-title">Your Speciality. Your Workflow. Your Digital Pad.</div>
+          <div class="chap-vo">"Sure+ — Your Speciality. Your Workflow. Your Digital Pad."</div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const video = document.getElementById("promoVideo");
+    const buttons = document.querySelectorAll(".chap-btn");
+    const starts = [0, 4, 8, 14, 19, 25];
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        video.currentTime = Number(btn.dataset.time);
+        video.play();
+      });
+    });
+
+    video.addEventListener("timeupdate", () => {
+      const t = video.currentTime;
+      let activeIdx = 0;
+      starts.forEach((s, idx) => {
+        if (t >= s) activeIdx = idx;
+      });
+      buttons.forEach((btn, idx) => {
+        btn.classList.toggle("active", idx === activeIdx);
+      });
+    });
+  </script>
+</body>
+</html>

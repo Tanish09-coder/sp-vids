@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts",
+    "render:sureplus": "remotion render src/index.ts SurePlusPromo output/sure-plus-promo-1080x1920.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p",
+    "render:sureplus-nlt": "remotion render src/index.ts SurePlus-NeverLoseTouch output/sure-plus-never-lose-touch.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p --timeout=90000",
     "render:all": "npm run render:lacy",
     "render:lacy": "remotion render src/index.ts LacyShell-Hero out/lacy-hero.mp4 && remotion render src/index.ts LacyShell-Launch out/lacy-launch.mp4 && remotion render src/index.ts LacyShell-Features out/lacy-features.mp4 && remotion render src/index.ts LacyShell-Social out/lacy-social.mp4 && remotion render src/index.ts LacyShell-Demo out/lacy-demo.mp4",
     "render:hero": "remotion render src/index.ts LacyShell-Hero out/lacy-hero.mp4",

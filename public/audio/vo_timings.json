@@ -1,0 +1,127 @@
+[
+  {
+    "id": "scene1",
+    "start": 0.25,
+    "duration": 2.594626,
+    "end": 2.844626,
+    "file": "audio/vo_scene1.wav",
+    "hinglish": "Har doctor ka treatment approach alag hota hai.",
+    "subtitles": [
+      {
+        "start": 0.25,
+        "end": 0.983,
+        "text": "Har doctor ka"
+      },
+      {
+        "start": 0.983,
+        "end": 2.995,
+        "text": "treatment approach alag hota hai."
+      }
+    ]
+  },
+  {
+    "id": "scene2",
+    "start": 4.25,
+    "duration": 2.822132,
+    "end": 7.072132,
+    "file": "audio/vo_scene2.wav",
+    "hinglish": "Lekin sabke liye ek hi generic clinical pad?",
+    "subtitles": [
+      {
+        "start": 4.25,
+        "end": 5.3,
+        "text": "Lekin sabke liye"
+      },
+      {
+        "start": 5.3,
+        "end": 7.222,
+        "text": "ek hi generic clinical pad?"
+      }
+    ]
+  },
+  {
+    "id": "scene3",
+    "start": 8.2,
+    "duration": 5.522222,
+    "end": 13.722221999999999,
+    "file": "audio/vo_scene3.wav",
+    "hinglish": "Unnecessary sections, missing speciality-specific details aur documentation ka extra hassle!",
+    "subtitles": [
+      {
+        "start": 8.2,
+        "end": 9.489,
+        "text": "Unnecessary sections,"
+      },
+      {
+        "start": 9.489,
+        "end": 11.636,
+        "text": "missing speciality-specific details"
+      },
+      {
+        "start": 11.636,
+        "end": 13.872,
+        "text": "aur documentation ka extra hassle!"
+      }
+    ]
+  },
+  {
+    "id": "scene4",
+    "start": 14.35,
+    "duration": 2.334853,
+    "end": 16.684853,
+    "file": "audio/vo_scene4.wav",
+    "hinglish": "Is problem ka solution hai Sure+!",
+    "subtitles": [
+      {
+        "start": 14.35,
+        "end": 16.247,
+        "text": "Is problem ka solution hai"
+      },
+      {
+        "start": 16.247,
+        "end": 16.835,
+        "text": "Sure+!"
+      }
+    ]
+  },
+  {
+    "id": "scene5",
+    "start": 19.25,
+    "duration": 3.461701,
+    "end": 22.711701,
+    "file": "audio/vo_scene5.wav",
+    "hinglish": "Ab har speciality ke liye customised digital clinical pad.",
+    "subtitles": [
+      {
+        "start": 19.25,
+        "end": 20.768,
+        "text": "Ab har speciality ke liye"
+      },
+      {
+        "start": 20.768,
+        "end": 22.862,
+        "text": "customised digital clinical pad."
+      }
+    ]
+  },
+  {
+    "id": "scene6",
+    "start": 25.3,
+    "duration": 3.818798,
+    "end": 29.118798,
+    "file": "audio/vo_scene6.wav",
+    "hinglish": "Sure+ \u2014 Your Speciality. Your Workflow. Your Digital Pad.",
+    "subtitles": [
+      {
+        "start": 25.3,
+        "end": 26.937,
+        "text": "Sure+ \u2014 Your Speciality."
+      },
+      {
+        "start": 26.937,
+        "end": 29.269,
+        "text": "Your Workflow. Your Digital Pad."
+      }
+    ]
+  }
+]

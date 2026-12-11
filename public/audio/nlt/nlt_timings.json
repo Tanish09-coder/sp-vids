@@ -1,0 +1,433 @@
+{
+  "fps": 30,
+  "totalDurationSec": 80.0,
+  "totalFrames": 2400,
+  "scenes": {
+    "1": {
+      "startSec": 0.0,
+      "endSec": 25.471,
+      "startFrame": 0,
+      "endFrame": 764,
+      "durationFrames": 764
+    },
+    "2": {
+      "startSec": 25.471,
+      "endSec": 55.363,
+      "startFrame": 764,
+      "endFrame": 1661,
+      "durationFrames": 897
+    },
+    "3": {
+      "startSec": 55.363,
+      "endSec": 65.836,
+      "startFrame": 1661,
+      "endFrame": 1975,
+      "durationFrames": 314
+    },
+    "4": {
+      "startSec": 65.836,
+      "endSec": 80.0,
+      "startFrame": 1975,
+      "endFrame": 2400,
+      "durationFrames": 425
+    }
+  },
+  "lines": [
+    {
+      "id": "s1_riya",
+      "scene": 1,
+      "start": 0.35,
+      "duration": 4.598,
+      "end": 4.948,
+      "file": "audio/nlt/s1_riya.wav",
+      "text": "Meet Riya. She had a doctor's appointment today, but completely forgot about it.",
+      "subtitles": [
+        {
+          "start": 0.35,
+          "end": 0.94,
+          "text": "Meet Riya."
+        },
+        {
+          "start": 0.94,
+          "end": 3.357,
+          "text": "She had a doctor's appointment today, but"
+        },
+        {
+          "start": 3.357,
+          "end": 5.068,
+          "text": "completely forgot about it."
+        }
+      ]
+    },
+    {
+      "id": "s1_priya",
+      "scene": 1,
+      "start": 5.298,
+      "duration": 4.192,
+      "end": 9.491,
+      "file": "audio/nlt/s1_priya.wav",
+      "text": "Meet Priya. She needs her prescription, but can't find where she kept it.",
+      "subtitles": [
+        {
+          "start": 5.298,
+          "end": 5.948,
+          "text": "Meet Priya."
+        },
+        {
+          "start": 5.948,
+          "end": 8.428,
+          "text": "She needs her prescription, but can't find"
+        },
+        {
+          "start": 8.428,
+          "end": 9.611,
+          "text": "where she kept it."
+        }
+      ]
+    },
+    {
+      "id": "s1_jiya",
+      "scene": 1,
+      "start": 9.841,
+      "duration": 4.95,
+      "end": 14.791,
+      "file": "audio/nlt/s1_jiya.wav",
+      "text": "And here's Jiya. She needs to show her previous medical report, but it's nowhere to be found.",
+      "subtitles": [
+        {
+          "start": 9.841,
+          "end": 10.711,
+          "text": "And here's Jiya."
+        },
+        {
+          "start": 10.711,
+          "end": 12.778,
+          "text": "She needs to show her previous medical"
+        },
+        {
+          "start": 12.778,
+          "end": 14.911,
+          "text": "report, but it's nowhere to be found."
+        }
+      ]
+    },
+    {
+      "id": "s1_patient4",
+      "scene": 1,
+      "start": 15.141,
+      "duration": 5.089,
+      "end": 20.23,
+      "file": "audio/nlt/s1_patient4.wav",
+      "text": "And one more patient. He wants to check his consultation bill, but can't find that either!",
+      "subtitles": [
+        {
+          "start": 15.141,
+          "end": 16.355,
+          "text": "And one more patient."
+        },
+        {
+          "start": 16.355,
+          "end": 18.668,
+          "text": "He wants to check his consultation bill,"
+        },
+        {
+          "start": 18.668,
+          "end": 20.35,
+          "text": "but can't find that either!"
+        }
+      ]
+    },
+    {
+      "id": "s1_summary",
+      "scene": 1,
+      "start": 20.78,
+      "duration": 4.092,
+      "end": 24.871,
+      "file": "audio/nlt/s1_summary.wav",
+      "text": "Different patients. Different problems. But one common frustration.",
+      "subtitles": [
+        {
+          "start": 20.78,
+          "end": 21.976,
+          "text": "Different patients."
+        },
+        {
+          "start": 21.976,
+          "end": 23.172,
+          "text": "Different problems."
+        },
+        {
+          "start": 23.172,
+          "end": 24.991,
+          "text": "But one common frustration."
+        }
+      ]
+    },
+    {
+      "id": "s2_intro",
+      "scene": 2,
+      "start": 25.471,
+      "duration": 6.834,
+      "end": 32.305,
+      "file": "audio/nlt/s2_intro.wav",
+      "text": "But what if managing all these little things became easier? Introducing Sure+ \u2014 Your Smart Clinic Management Solution.",
+      "subtitles": [
+        {
+          "start": 25.471,
+          "end": 27.67,
+          "text": "But what if managing all these little"
+        },
+        {
+          "start": 27.67,
+          "end": 28.918,
+          "text": "things became easier?"
+        },
+        {
+          "start": 28.918,
+          "end": 30.047,
+          "text": "Introducing Sure+ \u2014"
+        },
+        {
+          "start": 30.047,
+          "end": 32.425,
+          "text": "Your Smart Clinic Management Solution."
+        }
+      ]
+    },
+    {
+      "id": "s2_connected",
+      "scene": 2,
+      "start": 32.705,
+      "duration": 4.351,
+      "end": 37.055,
+      "file": "audio/nlt/s2_connected.wav",
+      "text": "With Sure+, your patients stay connected with your clinic, even after they leave.",
+      "subtitles": [
+        {
+          "start": 32.705,
+          "end": 35.152,
+          "text": "With Sure+, your patients stay connected with"
+        },
+        {
+          "start": 35.152,
+          "end": 37.175,
+          "text": "your clinic, even after they leave."
+        }
+      ]
+    },
+    {
+      "id": "s2_riya",
+      "scene": 2,
+      "start": 37.405,
+      "duration": 5.421,
+      "end": 42.827,
+      "file": "audio/nlt/s2_riya.wav",
+      "text": "Riya never misses her appointment because she receives call reminders and WhatsApp reminders.",
+      "subtitles": [
+        {
+          "start": 37.405,
+          "end": 40.057,
+          "text": "Riya never misses her appointment because she"
+        },
+        {
+          "start": 40.057,
+          "end": 42.947,
+          "text": "receives call reminders and WhatsApp reminders."
+        }
+      ]
+    },
+    {
+      "id": "s2_priya",
+      "scene": 2,
+      "start": 43.127,
+      "duration": 3.305,
+      "end": 46.432,
+      "file": "audio/nlt/s2_priya.wav",
+      "text": "Priya can easily access her prescription right on her phone.",
+      "subtitles": [
+        {
+          "start": 43.127,
+          "end": 45.704,
+          "text": "Priya can easily access her prescription right"
+        },
+        {
+          "start": 45.704,
+          "end": 46.552,
+          "text": "on her phone."
+        }
+      ]
+    },
+    {
+      "id": "s2_jiya",
+      "scene": 2,
+      "start": 46.732,
+      "duration": 3.677,
+      "end": 50.409,
+      "file": "audio/nlt/s2_jiya.wav",
+      "text": "Jiya can find her previous medical reports whenever she needs them.",
+      "subtitles": [
+        {
+          "start": 46.732,
+          "end": 49.072,
+          "text": "Jiya can find her previous medical reports"
+        },
+        {
+          "start": 49.072,
+          "end": 50.529,
+          "text": "whenever she needs them."
+        }
+      ]
+    },
+    {
+      "id": "s2_patient4",
+      "scene": 2,
+      "start": 50.709,
+      "duration": 4.054,
+      "end": 54.763,
+      "file": "audio/nlt/s2_patient4.wav",
+      "text": "And that last patient? His consultation bill is right there on WhatsApp!",
+      "subtitles": [
+        {
+          "start": 50.709,
+          "end": 51.983,
+          "text": "And that last patient?"
+        },
+        {
+          "start": 51.983,
+          "end": 54.242,
+          "text": "His consultation bill is right there on"
+        },
+        {
+          "start": 54.242,
+          "end": 54.883,
+          "text": "WhatsApp!"
+        }
+      ]
+    },
+    {
+      "id": "s3_emotion1",
+      "scene": 3,
+      "start": 55.363,
+      "duration": 4.637,
+      "end": 60.0,
+      "file": "audio/nlt/s3_emotion1.wav",
+      "text": "Because taking care of patients isn't just about treating them during a consultation.",
+      "subtitles": [
+        {
+          "start": 55.363,
+          "end": 57.682,
+          "text": "Because taking care of patients isn't just"
+        },
+        {
+          "start": 57.682,
+          "end": 60.12,
+          "text": "about treating them during a consultation."
+        }
+      ]
+    },
+    {
+      "id": "s3_emotion2",
+      "scene": 3,
+      "start": 60.3,
+      "duration": 4.936,
+      "end": 65.236,
+      "file": "audio/nlt/s3_emotion2.wav",
+      "text": "It's about staying connected, making their experience easier, and being there when they need you.",
+      "subtitles": [
+        {
+          "start": 60.3,
+          "end": 63.054,
+          "text": "It's about staying connected, making their experience"
+        },
+        {
+          "start": 63.054,
+          "end": 65.028,
+          "text": "easier, and being there when they need"
+        },
+        {
+          "start": 65.028,
+          "end": 65.356,
+          "text": "you."
+        }
+      ]
+    },
+    {
+      "id": "s4_cta1",
+      "scene": 4,
+      "start": 65.836,
+      "duration": 4.837,
+      "end": 70.673,
+      "file": "audio/nlt/s4_cta1.wav",
+      "text": "So, don't let patients slip through the cracks. Make every interaction count.",
+      "subtitles": [
+        {
+          "start": 65.836,
+          "end": 68.351,
+          "text": "So, don't let patients slip through the"
+        },
+        {
+          "start": 68.351,
+          "end": 68.803,
+          "text": "cracks."
+        },
+        {
+          "start": 68.803,
+          "end": 70.793,
+          "text": "Make every interaction count."
+        }
+      ]
+    },
+    {
+      "id": "s4_cta2",
+      "scene": 4,
+      "start": 71.023,
+      "duration": 4.684,
+      "end": 75.707,
+      "file": "audio/nlt/s4_cta2.wav",
+      "text": "Choose Sure+. Manage your clinic smarter. Take care of your patients better.",
+      "subtitles": [
+        {
+          "start": 71.023,
+          "end": 71.846,
+          "text": "Choose Sure+."
+        },
+        {
+          "start": 71.846,
+          "end": 73.555,
+          "text": "Manage your clinic smarter."
+        },
+        {
+          "start": 73.555,
+          "end": 75.827,
+          "text": "Take care of your patients better."
+        }
+      ]
+    },
+    {
+      "id": "s4_tagline",
+      "scene": 4,
+      "start": 76.057,
+      "duration": 2.798,
+      "end": 78.855,
+      "file": "audio/nlt/s4_tagline.wav",
+      "text": "Sure+ \u2014 Better Connected. Better Care.",
+      "subtitles": [
+        {
+          "start": 76.057,
+          "end": 76.601,
+          "text": "Sure+ \u2014"
+        },
+        {
+          "start": 76.601,
+          "end": 77.922,
+          "text": "Better Connected."
+        },
+        {
+          "start": 77.922,
+          "end": 78.975,
+          "text": "Better Care."
+        }
+      ]
+    }
+  ]
+}
